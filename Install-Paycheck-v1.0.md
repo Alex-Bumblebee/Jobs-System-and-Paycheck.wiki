@@ -1,4 +1,4 @@
-**Install v1.0**
+**Install Paycheck v1.0**
 
 - Download resources on github
 - Extract the file : Paycheck-v1.0.zip
