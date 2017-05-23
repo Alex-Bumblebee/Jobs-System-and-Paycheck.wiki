@@ -1,4 +1,4 @@
-**Install Jobs System v1.0**
+**Install Jobs System v2.0**
 
 - Download resources on github
 - Choose either FR version or EN version and add it to the resources folder
