@@ -1,4 +1,4 @@
-**Install Jobs System v2.0**
+**Install Jobs System v2.1**
 
 - Download resources on github
 - Add it to the resources folder
